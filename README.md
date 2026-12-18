@@ -82,6 +82,6 @@ Available for **distinguished projects**: full-time, contract, or remote.
 - **Location:** Dullewala, Punjab, Pakistan · Remote (PKT)
 - **Hours:** Mon - Fri, 09:00 - 18:00 PKT
 
-**Start a conversation:** [zohaibnawaz.dev@gmail.com](mailto:zohaibnawaz.dev@gmail.com)
+**Start a conversation:** [contact@zohaibnawaz.dev](mailto:contact@zohaibnawaz.dev)
 
 *Clarity over cleverness. Performance is a feature. Systems, not screens.*
